@@ -12,9 +12,12 @@ __pycache__/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
-# Крупные бинарники аналитики / legal (кладите локально)
-/analytics/*.xlsx
+# Legal: шаблоны Word — локально (не в git)
 /legal/*.docx
+
+# Прочие тяжёлые xlsx в analytics (шаблон финмодели — в репозитории)
+/analytics/*_local.xlsx
+/analytics/~$*.xlsx
 
 # IDE
 .idea/
