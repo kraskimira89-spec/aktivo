@@ -8,6 +8,21 @@ __pycache__/
 .env
 .env.*
 
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Крупные бинарники аналитики / legal (кладите локально)
+/analytics/*.xlsx
+/legal/*.docx
+
 # IDE
 .idea/
 .vscode/
+
+# Документы и выгрузки в docs (не версионируем)
+docs/*.xlsx
+docs/*.docx
+
+# Локальные скрипты (не в репозитории)
+/scripts/
