@@ -1,0 +1,13 @@
+# Артефакты исследования (объёмно)
+/research/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
